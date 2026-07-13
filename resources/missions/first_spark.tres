@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="MissionDefinition" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/resources/mission_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = &"first_spark"
+title = "First Spark"
+briefing = "Recover a courier satchel before the Ember Wardens find it."
+category = &"story"
+objectives = Array[String](["Meet Rook under the viaduct", "Reach the old tram depot", "Escape the patrol search radius"])
+rewards = {"cash": 750, "reputation_tidebreakers": 5}

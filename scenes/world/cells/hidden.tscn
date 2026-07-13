@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://cell_hidden"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_1"]
+size = Vector3(80, 8, 80)
+
+[node name="HiddenCell" type="Node3D"]
+
+[node name="Landmark" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_1")
