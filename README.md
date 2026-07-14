@@ -18,3 +18,7 @@ The game is set in Emberwake, a rain-bright port city built around warm geotherm
 - Resource classes for data-driven content.
 - Placeholder scenes and `.tres` assets to validate the project structure.
 - Documentation in `docs/architecture.md`, `docs/world_design.md`, and `docs/mission_system.md`.
+
+## AAA First-Person Controller
+
+The project now includes a modular Godot 4.7 first-person controller foundation at `res://scenes/player/aaa_fps_player.tscn`. It uses `CharacterBody3D`, `Camera3D`, `SpringArm3D`, `AnimationPlayer`, `AnimationTree`, `Skeleton3D`, exported resources, signals, and component-driven interaction hooks. See `docs/first_person_controller.md` for setup, API, signal, and extension documentation.
