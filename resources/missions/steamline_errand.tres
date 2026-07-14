@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="MissionDefinition" load_steps=2 format=3 uid="uid://steamline_errand"]
+[ext_resource type="Script" path="res://scripts/resources/MissionDefinition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+mission_id = &"steamline_errand"
+title = "Steamline Errand"
+briefing = "Move a sealed union manifest through Cinder Quay before Vanta Ledger auditors seize it."
+faction_id = &"kettle_union"
+district_id = &"cinder_quay"
+objectives = [{"id": &"collect_manifest", "description": "Collect the sealed harbor manifest.", "target_count": 1, "current_count": 0, "optional": false}, {"id": &"deliver_manifest", "description": "Deliver it to the clinic basement courier desk.", "target_count": 1, "current_count": 0, "optional": false}]
+reward_cash = 400
+reward_reputation = 2

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="VehicleDefinition" load_steps=2 format=3 uid="uid://kestrel_van_def"]
+[ext_resource type="Script" path="res://scripts/resources/VehicleDefinition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+vehicle_id = &"kestrel_van"
+display_name = "Kestrel Delivery Van"
+max_speed = 28.0
+acceleration = 16.0
+braking = 26.0
+turn_speed = 2.1
+durability = 140.0
+seats = 2

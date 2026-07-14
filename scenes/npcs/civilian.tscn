@@ -1,6 +1,4 @@
-[gd_scene load_steps=2 format=3 uid="uid://npc_civilian"]
-[ext_resource type="Script" path="res://scripts/ai/ai_brain.gd" id="1"]
+[gd_scene load_steps=2 format=3 uid="uid://emberwake_civilian"]
+[ext_resource type="Script" path="res://scripts/ai/CivilianAI.gd" id="1"]
 [node name="Civilian" type="CharacterBody3D"]
-[node name="AIBrain" type="Node" parent="."]
 script = ExtResource("1")
-faction = &"civilian"

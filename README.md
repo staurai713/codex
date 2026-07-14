@@ -1,16 +1,20 @@
-# Neon Harbor: Ashfall
+# Emberwake City
 
-An original Godot 4.7 open-world crime action sandbox prototype. It provides a scalable project layout, data-driven missions, streaming districts, AI/crime/economy/save foundations, placeholder scenes, and extensible components without copying any existing franchise content.
+**Emberwake City** is an original Godot 4.7 open-world urban action sandbox starter project. It defines a fictional volcanic bay metropolis, original factions, placeholder gameplay systems, reusable controllers, and data-driven resources for missions, weapons, vehicles, inventory items, shops, NPC schedules, and world districts.
 
 ## Run
-Open `project.godot` in Godot 4.7 and run `scenes/main/Main.tscn`.
 
-## Identity
-The setting is **Neon Harbor**, a coastal megacity bordered by ash desert, alpine forest, lakes, docks, tunnels, an airport, suburbs, and finance towers. Factions, missions, names, and mechanics are original placeholders intended for expansion.
+1. Open `project.godot` in Godot 4.7.
+2. Run `res://scenes/main/Main.tscn`.
 
-## Architecture Highlights
-- Autoload managers for game state, save/load, streaming, missions, crime, and economy.
-- Composition components for health, stamina, inventory, weapons, vehicles, schedules, and interactables.
-- Data-driven `MissionDefinition` resources.
-- Streaming world cells around the player.
-- Networking-ready command/event boundaries documented in `docs/ARCHITECTURE.md`.
+## Original Setting
+
+The game is set in Emberwake, a rain-bright port city built around warm geothermal canals, glass markets, terraced cliff roads, reclaimed rail yards, and ash-silver beaches. Public order is strained by corporate salvage guilds, neighborhood courier crews, city inspectors, dock unions, street medics, and rival smuggling syndicates. All names, missions, factions, maps, UI labels, and placeholder assets are original to this repository.
+
+## Included Systems
+
+- Autoload managers for game state, world streaming, crime response, missions, and saving.
+- Strongly typed player, vehicle, weapon, civilian AI, and police AI scripts.
+- Resource classes for data-driven content.
+- Placeholder scenes and `.tres` assets to validate the project structure.
+- Documentation in `docs/architecture.md`, `docs/world_design.md`, and `docs/mission_system.md`.

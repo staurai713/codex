@@ -1,0 +1,2 @@
+[gd_scene format=3 uid="uid://hud_placeholder"]
+[node name="HUDPlaceholder" type="Control"]

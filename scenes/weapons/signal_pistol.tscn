@@ -1,0 +1,6 @@
+[gd_scene load_steps=3 format=3 uid="uid://signal_pistol"]
+[ext_resource type="Script" path="res://scripts/weapons/WeaponController.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/weapons/signal_pistol.tres" id="2"]
+[node name="SignalPistol" type="Node3D"]
+script = ExtResource("1")
+definition = ExtResource("2")

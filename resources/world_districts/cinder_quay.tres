@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="WorldDistrictDefinition" load_steps=2 format=3 uid="uid://cinder_quay"]
+[ext_resource type="Script" path="res://scripts/resources/WorldDistrictDefinition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+district_id = &"cinder_quay"
+display_name = "Cinder Quay"
+grid_position = Vector2i(0, 0)
+scene_path = "res://world/cinder_quay_placeholder.tscn"
+faction_influence = {"kettle_union": 65, "vanta_ledger": 20, "marrow_court": 15}
+ambient_heat = 1
