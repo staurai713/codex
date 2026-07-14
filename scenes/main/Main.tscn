@@ -1,69 +1,14 @@
-[gd_scene load_steps=8 format=3 uid="uid://main_neon_harbor"]
+[gd_scene load_steps=2 format=3 uid="uid://emberwake_main"]
 
-[ext_resource type="Script" path="res://scripts/player/player_controller.gd" id="1"]
-[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="2"]
-
-[ext_resource type="Script" path="res://scripts/components/health_component.gd" id="3"]
-
-[ext_resource type="Script" path="res://scripts/components/stamina_component.gd" id="4"]
-
-[ext_resource type="Script" path="res://scripts/components/inventory_component.gd" id="5"]
-
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1"]
-radius = 0.35
-height = 1.8
+[ext_resource type="Script" path="res://scripts/player/PlayerController.gd" id="1_player"]
 
 [node name="Main" type="Node3D"]
 
 [node name="WorldRoot" type="Node3D" parent="."]
 
 [node name="Player" type="CharacterBody3D" parent="."]
-script = ExtResource("1")
+script = ExtResource("1_player")
 
-[node name="HealthComponent" type="Node" parent="Player"]
-script = ExtResource("3")
-
-[node name="StaminaComponent" type="Node" parent="Player"]
-script = ExtResource("4")
-
-[node name="InventoryComponent" type="Node" parent="Player"]
-script = ExtResource("5")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Player"]
-shape = SubResource("CapsuleShape3D_1")
-
-[node name="CameraRig" type="Node3D" parent="Player"]
-
-[node name="Camera3D" type="Camera3D" parent="Player/CameraRig"]
-transform = Transform3D(1, 0, 0, 0, 0.866, 0.5, 0, -0.5, 0.866, 0, 2.2, 5.5)
+[node name="Camera3D" type="Camera3D" parent="Player"]
+transform = Transform3D(1, 0, 0, 0, 0.866025, 0.5, 0, -0.5, 0.866025, 0, 6, 10)
 current = true
-
-[node name="Sun" type="DirectionalLight3D" parent="."]
-light_energy = 2.0
-
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
-
-[node name="HUD" type="CanvasLayer" parent="."]
-script = ExtResource("2")
-
-[node name="Root" type="Control" parent="HUD"]
-layout_mode = 3
-anchors_preset = 15
-
-[node name="WantedLabel" type="Label" parent="HUD/Root"]
-unique_name_in_owner = true
-offset_left = 24.0
-offset_top = 24.0
-text = "Heat:"
-
-[node name="MoneyLabel" type="Label" parent="HUD/Root"]
-unique_name_in_owner = true
-offset_left = 24.0
-offset_top = 52.0
-text = "$350"
-
-[node name="NotificationLabel" type="Label" parent="HUD/Root"]
-unique_name_in_owner = true
-offset_left = 24.0
-offset_top = 84.0
-text = "Welcome to Neon Harbor"

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ShopDefinition" load_steps=2 format=3 uid="uid://cinder_quay_supply"]
+[ext_resource type="Script" path="res://scripts/resources/ShopDefinition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+shop_id = &"cinder_quay_supply"
+display_name = "Quay Night Supply"
+district_id = &"cinder_quay"
+stock_item_ids = [&"thermal_bandage", &"signal_pistol"]
+markup = 1.15
+open_hour = 18
+close_hour = 4

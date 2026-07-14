@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="InventoryItemDefinition" load_steps=2 format=3 uid="uid://thermal_bandage"]
+[ext_resource type="Script" path="res://scripts/resources/InventoryItemDefinition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+item_id = &"thermal_bandage"
+display_name = "Thermal Bandage"
+description = "A self-warming street medic wrap used around the harbor."
+stack_limit = 5
+value = 30
+tags = [&"medical", &"consumable"]

@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="NPCScheduleDefinition" load_steps=2 format=3 uid="uid://dock_civilian_day"]
+[ext_resource type="Script" path="res://scripts/resources/NPCScheduleDefinition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+schedule_id = &"dock_civilian_day"
+npc_role = &"dock_worker"
+entries = [{"hour": 6, "state": &"commute", "location": &"morrow_steps"}, {"hour": 8, "state": &"work", "location": &"cinder_quay"}, {"hour": 18, "state": &"social", "location": &"union_hall"}]
