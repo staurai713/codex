@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://hollow_star_seraph"]
+
+[ext_resource type="Script" path="res://scripts/boss/BossController.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/components/HealthComponent.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/components/PoiseComponent.gd" id="3"]
+
+[node name="HollowStarSeraph" type="CharacterBody3D"]
+script = ExtResource("1")
+boss_name = "Seraph of the Hollow Star"
+archetype = &"giant"
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+
+[node name="HealthComponent" type="Node" parent="."]
+script = ExtResource("2")
+max_health = 900.0
+
+[node name="PoiseComponent" type="Node" parent="."]
+script = ExtResource("3")
+max_poise = 180.0

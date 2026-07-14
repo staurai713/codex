@@ -1,17 +1,18 @@
-# Design Bible
+# Veil of Asterfall Design Bible
 
-## World Districts
-Downtown, Financial District, Residential Suburbs, Industrial Yards, Docks, Airport, Countryside, Forests, Mountains, Ash Desert, Lakes, Rivers, Highways, Underground Tunnels, and Hidden Areas.
+## Pillars
+- Deliberate melee combat driven by stamina, poise, stance selection, directional guarding, parries, ripostes, weapon arts, spells, bows, and throwables.
+- Non-linear exploration through ruined cathedrals, drowned forests, ash volcanoes, frozen observatories, underground cities, and hidden sanctums.
+- Risk-versus-reward progression where lost Star-Echoes can be reclaimed or forfeited.
 
-## Original Factions
-- Tidebreakers: dockside smugglers turned neighborhood protectors.
-- Ember Wardens: desert refinery militia.
-- Glass Ledger: financial district white-collar syndicate.
-- Metro Shield: city police and emergency response.
+## Original World
+Asterfall's kingdoms worshipped fallen constellations until star-forges ruptured and created the Mourning Veil. Survivors include the Lantern Compact, the Rootbound Choir, the Gloam Cartographers, and the Cinder Abbey.
 
-## Systems Roadmap
-Player traversal includes walking, running, sprinting, jumping, swimming, diving, climbing, mantling, vaulting, rolling, cover, ragdoll hooks, fall damage, health regeneration, stamina, hunger, and thirst extension points.
+## Example Enemies
+- Veilbound Footman: shielded melee guard that can perfect block reckless attacks.
+- Briar Eel Archer: swamp ambusher using poison arrows and retreats.
+- Censer Matron: corruption mage with group buffs.
+- Glasswing Revenant: flying assassin that dives after spellcasts.
 
-Vehicles include cars, SUVs, trucks, motorcycles, boats, helicopters, and airplanes through shared vehicle interfaces.
-
-Weapons include pistols, revolvers, SMGs, rifles, shotguns, sniper rifles, launchers, grenades, and melee archetypes through `Weapon` resources/scenes.
+## Example Boss
+Seraph of the Hollow Star opens with ceremonial spear forms, enters a winged spell phase below 66% health, then fractures the arena below 33% health to expose weak star-cores.

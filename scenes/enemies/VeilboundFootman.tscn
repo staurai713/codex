@@ -1,0 +1,19 @@
+[gd_scene load_steps=5 format=3 uid="uid://veilbound_footman"]
+
+[ext_resource type="Script" path="res://scripts/ai/EnemyAIController.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/components/HealthComponent.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/components/PoiseComponent.gd" id="3"]
+
+[node name="VeilboundFootman" type="CharacterBody3D"]
+script = ExtResource("1")
+archetype = &"melee"
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+
+[node name="HealthComponent" type="Node" parent="."]
+script = ExtResource("2")
+max_health = 90.0
+
+[node name="PoiseComponent" type="Node" parent="."]
+script = ExtResource("3")
+max_poise = 42.0

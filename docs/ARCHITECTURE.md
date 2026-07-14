@@ -1,16 +1,13 @@
 # Architecture
 
-## Principles
-- Strongly typed GDScript and signals for loose coupling.
-- Composition-first entities: player, NPCs, vehicles, weapons, shops, and mission actors are assembled from reusable components.
-- Autoload managers expose stable service APIs and avoid scene-specific assumptions.
-- Multiplayer preparation: gameplay intent flows through command-like methods (`request_enter_vehicle`, `report_crime`, `start_mission`) so RPC wrappers can be added later.
+## Scene Hierarchy
+- `scenes/main/Main.tscn`: boot scene, world directors, test arena, player, sample enemy, sample boss, and HUD.
+- `scenes/player/Player.tscn`: CharacterBody3D with `PlayerRPGController`, `HealthComponent`, `StaminaComponent`, `PoiseComponent`, and `AnimationTree`.
+- `scenes/enemies/VeilboundFootman.tscn`: enemy CharacterBody3D using `EnemyAIController` and NavigationAgent3D.
+- `scenes/bosses/HollowStarSeraph.tscn`: boss scene using `BossController`.
 
-## World Streaming
-`WorldStreamer` tracks a focus node and loads `WorldCellDefinition` entries within a configurable radius. Cells represent downtown, finance, suburbs, industry, docks, airport, countryside, forest, mountains, desert, lakes, rivers, highways, tunnels, and hidden areas.
+## Code Modules
+Combat resources describe damage, stamina costs, block windows, combo chains, weapon arts, and scaling. Components own reusable state such as health, stamina, poise, inventory, and progression. Controllers consume components and emit signals for animation, UI, audio, and quests.
 
-## Mission Framework
-`MissionDirector` consumes `MissionDefinition` resources with typed objectives, rewards, prerequisites, and fail conditions. Designers can add missions without editing code.
-
-## Save System
-`SaveSystem` serializes slots to `user://saves/`, including player state, world facts, mission progress, inventory, vehicles, properties, NPC state, and reputation.
+## Extension Guide
+Create new content by adding Resource files first, then wiring scenes to the generic controllers. Avoid hard-coded quest, item, enemy, or weapon logic when a Resource field or signal can be used instead.

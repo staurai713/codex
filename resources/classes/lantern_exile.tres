@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="CharacterClassData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/resources/CharacterClassData.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"lantern_exile"
+display_name = "Lantern Exile"
+description = "A banished wayfinder trained to fight through black rain with blade, shield, and ember rites."
+starting_level = 7
+starting_items = Array[StringName]([&"ashen_vow_blade", &"cracked_lantern_shield", &"mourning_flask"])
+skill_tree_roots = Array[StringName]([&"ember_guard", &"wayfinder_step"])

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/resources/WeaponData.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"ashen_vow_blade"
+display_name = "Ashen Vow Blade"
+light_damage = 48.0
+heavy_damage = 86.0
+poise_damage = 22.0
+combo_chain = Array[StringName]([&"vow_cut", &"cinder_cross", &"oathbreaker"])
+weapon_art = &"veilcleave"
